@@ -13,9 +13,13 @@ A Sales Data showcasing how sales were made across several countries, regions, a
  - Microsoft Ecel (Data originated from it)
  - PowerBI Desktop (Used for ETL, and Vsualization)
 
-
-
-
+## Project Outcome
+The aim of the project is;
+- To identify how various salesperson generate sales across various various regions and states across all countries in Europe based on the product of the company.
+- To identify most profitable product across all regions and states in the countries across Europe.
+- To know which country, region and states give the highest sales with their salesperson.
+- To know whether target were met across various products by the salesperson.
+- To know their Revenue, Expenditure, Profit over the years across various product in the countries, regions, and states across Europe.
 
 
 
