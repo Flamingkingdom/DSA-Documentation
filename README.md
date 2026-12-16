@@ -12,3 +12,21 @@ A Sales Data showcasing how sales were made across several countries, regions, a
 ### Software Used
  - Microsoft Ecel (Data originated from it)
  - PowerBI Desktop (Used for ETL, and Vsualization)
+
+
+
+
+
+
+
+Visuals
+
+<img width="756" height="466" alt="Screenshot 2026-12-16 152419" src="https://github.com/user-attachments/assets/0131a80c-ef44-4736-bc3c-49bfda6c494c" />
+<img width="914" height="468" alt="Screenshot 2026-12-16 152243" src="https://github.com/user-attachments/assets/2d4e45e6-1390-48e0-acd8-f2d25617b6b4" />
+<img width="949" height="487" alt="Screenshot 2026-12-16 152539" src="https://github.com/user-attachments/assets/8ac7b48f-1d86-4bea-9dc5-f27b4b4e0d9d" />
+<img width="577" height="406" alt="Screenshot 2026-12-16 152705" src="https://github.com/user-attachments/assets/c372ca29-22de-4005-b9fc-bdeb253852e9" />
+<img width="511" height="293" alt="Screenshot 2026-12-16 152917" src="https://github.com/user-attachments/assets/1717c26b-4c18-4d23-99f9-862e91ebc227" />
+
+
+
+
